@@ -9,13 +9,12 @@
         { id: 'legacy', name: 'Legacy', inspiration: 'Azzaro The Most Wanted', price: 2399, gender: 'Men', notes: 'Cardamom, Ginger, Lemon', personality: ['Bold', 'Confident', 'Night'], vibe: 'Warm & Spicy' },
         { id: 'classic', name: 'Classic', inspiration: 'Dolce & Gabbana Pour Homme', price: 1699, gender: 'Men', notes: 'Citrus, Herbs, Tobacco', personality: ['Elegant', 'Traditional', 'Mature'], vibe: 'Herbal & Woody' },
         { id: '7one', name: '7ONE', inspiration: 'Invictus Legend', price: 1699, gender: 'Unisex', notes: 'Sea Salt, Grapefruit, Amber Wood', personality: ['Energetic', 'Sporty', 'Active'], vibe: 'Fresh & Aquatic' },
-        { id: 'bloom', name: 'Bloom', inspiration: 'VS Bombshell', price: 2100, gender: 'Women', notes: 'Passionfruit, Peony, Musk', personality: ['Sweet', 'Romantic', 'Youthful'], vibe: 'Floral & Fruity' },
+        { id: 'bloom', name: 'Bloom', inspiration: 'VS Bombshell', price: 2200, gender: 'Women', notes: 'Passionfruit, Peony, Musk', personality: ['Sweet', 'Romantic', 'Youthful'], vibe: 'Floral & Fruity' },
         { id: 'legendary', name: 'Legendary', inspiration: '1 Million Lucky', price: 1999, gender: 'Unisex', notes: 'Plum, Hazelnut, Amber', personality: ['Charismatic', 'Playful', 'Sweet'], vibe: 'Gourmand' },
         { id: 'intense', name: 'Intense', inspiration: 'Tom Ford Tuscan Leather', price: 2550, gender: 'Unisex', notes: 'Raspberry, Leather, Amber', personality: ['Rebellious', 'Sophisticated', 'Bold'], vibe: 'Leather & Suede' },
         { id: 'prime', name: 'Prime', inspiration: 'Bleu de Chanel', price: 1899, gender: 'Men', notes: 'Citrus, Spices, Siky Notes', personality: ['Modern', 'Versatile', 'Professional'], vibe: 'Woody & Aromatic' },
         { id: 'blue', name: 'Blue', inspiration: 'Light Blue D&G', price: 1899, gender: 'Women', notes: 'Mandarin, Grapefruit, Juniper', personality: ['Chic', 'Summer', 'Romantic'], vibe: 'Citrus & Floral' },
-        { id: 'homme', name: 'Homme', inspiration: 'Dior Homme Intense', price: 1899, gender: 'Men', notes: 'Lavender, Iris, Cedar', personality: ['Luxurious', 'Formal', 'Mysterious'], vibe: 'Powdery & Elegant' },
-        { id: 'auraoud', name: 'Aura Oud', inspiration: 'Ameer Al Oud', price: 2160, gender: 'Unisex', notes: 'Wood Notes, Agarwood, Vanilla, Sugar, Sandalwood, Herbal Notes', personality: ['Luxurious', 'Formal', 'Mysterious', 'Sweet', 'Bold'], vibe: 'Amber & Woody' }
+        { id: 'auraoud', name: 'Aura Oud', inspiration: 'Ameer Al Oud', price: 2500, gender: 'Unisex', notes: 'Wood Notes, Agarwood, Vanilla, Sugar, Sandalwood, Herbal Notes', personality: ['Luxurious', 'Formal', 'Mysterious', 'Sweet', 'Bold'], vibe: 'Amber & Woody' }
     ];
 
     // --- 2. NLP CLASSIFIER (Naive Bayes Simulation) ---
@@ -91,7 +90,7 @@
                 return "Our most affordable options are **BLOOM** (₨ 1,970) and **OCEAN** (₨ 1,970). Most of our core collection is priced around ₨ 2,400 to ₨ 2,700.";
 
             case 'price_high':
-                return "Our premium selection includes **BLUE** (₨ 2,900), **HOMME** (₨ 2,900), and **AURA OUD** (₨ 2,980). These use our highest quality imported oils.";
+                return "Our premium selection includes **BLUE** (₨ 2,900), **AURA OUD** (₨ 2,500), and **INTENSE** (₨ 2,550). These use our highest quality imported oils.";
 
             case 'shipping':
                 return "We ship nationwide! The delivery charges are only **₨ 200** for all orders across Pakistan.";
@@ -113,7 +112,7 @@
                 return "For ladies, **BLOOM** is incredibly popular for its floral sweetness, and **BLUE** is perfect for an elegant, chic vibe.";
 
             case 'longevity':
-                return "All our perfumes are EDP concentration. For extreme longevity (+8 hours), I highly recommend **HOMME**, **AURA OUD**, and **INTENSE**.";
+                return "All our perfumes are EDP concentration. For extreme longevity (+8 hours), I highly recommend **AURA OUD**, **INTENSE**, and **LEGACY**.";
 
             case 'return':
                 return "We accept returns only for defective pieces or problematic perfume boxes upon delivery. Clear evidence must be provided the same day. We do not offer exchanges. Please view our Return Policy page for more details.";
@@ -143,7 +142,7 @@
             return "Going to a party? You need **LEGACY** or **INTENSE**. These are bold, addictive, and will definitely get you noticed!";
         }
         if (text.includes('date') || text.includes('romantic') || text.includes('love')) {
-            return "For a romantic date, **BLUE** (for women) or **HOMME** (for men) create a mysterious and alluring aura.";
+            return "For a romantic date, **BLUE** (for women) or **LEGACY** (for men) create a mysterious and alluring aura.";
         }
         if (text.includes('gift')) {
             return "As a gift, **7ONE** and **LEGENDARY** are safe bets because they are Unisex and loved by almost everyone!";
