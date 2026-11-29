@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VELIRRA SIGNATURE NOIR II | A Fragrance Beyond Ordinary</title>
+    <meta name="description"
+        content="Velirra Signature Noir II — an oriental gourmand unisex fragrance. Cinnamon, bergamot, nutmeg, dates, vanilla orchid, amber, tonka, musk & sandalwood. 50ML EDP. Rs 3,780.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        .premium-badge-header {
+            display: inline-block;
+            background: linear-gradient(135deg, #b8860b, #ffd700);
+            color: #000;
+            font-size: 0.68rem;
+            font-weight: 700;
+            letter-spacing: 0.2rem;
+            padding: 0.3rem 0.9rem;
+            border-radius: 2px;
+            margin-bottom: 1rem;
+        }
+
+        .notes-grid-full {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .note-box-full {
+            background: rgba(201, 169, 98, 0.07);
+            border: 1px solid rgba(201, 169, 98, 0.2);
+            border-radius: 4px;
+            padding: 1rem;
+        }
+
+        .note-box-full .note-label {
+            color: var(--color-gold, #c9a962);
+            font-size: 0.72rem;
+            font-weight: 600;
+            letter-spacing: 0.12rem;
+            text-transform: uppercase;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .note-box-full p {
+            font-size: 0.88rem;
+            color: #ccc;
+            line-height: 1.5;
+        }
+
+        .note-experience {
+            margin-top: 0.4rem;
+            font-size: 0.78rem;
+            color: #888;
+            font-style: italic;
+        }
+
+        .perf-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.6rem;
+            margin-top: 0.8rem;
+        }
+
+        .perf-item {
+            font-size: 0.88rem;
+        }
+
+        .perf-item strong {
+            color: var(--color-gold, #c9a962);
+        }
+
+        @media (max-width: 600px) {
+            .notes-grid-full {
+                grid-template-columns: 1fr;
+            }
+
+            .perf-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body class="product-page">
+    <div class="top-bar">
+        <p>✦ VELIRRA SIGNATURE — THE PINNACLE OF THE COLLECTION</p>
+    </div>
+
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="logo.png" alt="VELIRRA" id="main-logo">
+                </a>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="gents.html">GENTS</a></li>
+                    <li><a href="ladies.html">LADIES</a></li>
+                    <li><a href="unisex.html">UNISEX</a></li>
+                    <li><a href="premium.html">PREMIUM</a></li>
+                    <li><a href="signature.html">SIGNATURE</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="#" aria-label="Account"><i class="fa-regular fa-user"></i></a>
+                <a href="#" aria-label="Search" class="search-trigger"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href="#" aria-label="Cart" class="cart-trigger">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay">
+        <div class="search-container">
+            <div class="search-header">
+                <input type="text" id="search-input" placeholder="Search for perfumes, notes, inspirations...">
+                <button class="close-search"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="search-results" id="search-results"></div>
+        </div>
+    </div>
+
+    <!-- Cart Drawer -->
+    <div class="cart-drawer">
+        <div class="cart-drawer-header">
+            <h3>YOUR CART</h3>
+            <button class="close-cart"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="cart-items" id="cart-items-container">
+            <div class="empty-cart-msg">Your cart is empty</div>
+        </div>
+        <div class="cart-footer">
+            <div class="promo-section">
+                <input type="text" id="promo-input" placeholder="Promo Code">
+                <button id="apply-promo">APPLY</button>
+            </div>
+            <div id="discount-row"
+                style="display: none; justify-content: space-between; margin-bottom: 10px; color: #e74c3c; font-weight: 600;">
+                <span>Discount (20%):</span>
+                <span id="discount-amount">-₨ 0</span>
+            </div>
+            <div id="delivery-row"
+                style="display: none; justify-content: space-between; margin-bottom: 10px; font-weight: 600;">
+                <span>Delivery Charges:</span>
+                <span>₨ 200</span>
+            </div>
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-subtotal">₨ 0</span>
+            </div>
+            <button class="checkout-btn">CHECKOUT</button>
+        </div>
+    </div>
+    <!-- Checkout Details Modal -->
+    <div class="checkout-modal" id="checkout-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>DELIVERY DETAILS</h3>
+                <button class="close-modal"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <form id="checkout-form">
+                <div class="form-group">
+                    <label>Phone Number *</label>
+                    <input type="tel" id="checkout-phone" placeholder="e.g. 03001234567" required>
+                </div>
+                <div class="form-group">
+                    <label>Full Delivery Address *</label>
+                    <textarea id="checkout-address" placeholder="House #, Street, Area, City" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label>Postal Code (Optional)</label>
+                    <input type="text" id="checkout-postal" placeholder="e.g. 46000">
+                </div>
+                <div class="form-group">
+                    <label>Google Map Link (Optional)</label>
+                    <input type="url" id="checkout-location" placeholder="Paste link here">
+                </div>
+                <button type="submit" class="confirm-order-btn">CONFIRM &amp; SEND ON WHATSAPP</button>
+            </form>
+        </div>
+    </div>
+    <div class="drawer-overlay"></div>
+
+    <main class="product-detail-main">
+        <div class="container">
+            <div class="product-detail-grid">
+                <div class="product-gallery">
+                    <div class="main-image-container">
+                        <div class="main-image active">
+                            <img src="noir2.jpeg" alt="VELIRRA Signature Noir II">
+                        </div>
+                        <div class="main-image">
+                            <img src="box.jpeg" alt="Box View">
+                        </div>
+                        <button class="gallery-nav prev"><i class="fa-solid fa-chevron-left"></i></button>
+                        <button class="gallery-nav next"><i class="fa-solid fa-chevron-right"></i></button>
+                    </div>
+                    <div class="image-dots">
+                        <span class="image-dot active"></span>
+                        <span class="image-dot"></span>
+                    </div>
+                </div>
+
+                <div class="product-details">
+                    <nav class="breadcrumb">
+                        <a href="index.html">Home</a> / <a href="signature.html">Signature</a> / Signature Noir II
+                    </nav>
+
+                    <div class="premium-badge-header">✦ SIGNATURE</div>
+
+                    <h1 class="product-title">VELIRRA SIGNATURE NOIR II</h1>
+                    <p class="product-subtitle">A Fragrance Beyond Ordinary</p>
+
+                    <div class="product-pricing">
+                        <span class="price-current">₨ 3,780</span>
+                    </div>
+
+                    <p class="product-description">
+                        Discover Velirra Signature Noir II, an exquisite fragrance crafted for individuals who
+                        appreciate sophistication, warmth and unforgettable presence. An alluring blend of aromatic
+                        spices, rich sweetness and sensual woody accords creates a fragrance that feels captivating from
+                        the very first spray. Its beautifully balanced composition unfolds into a warm, creamy and
+                        luxurious scent, leaving behind an elegant and memorable impression. Signature Noir II is more
+                        than a fragrance. It is an expression of confidence, individuality and timeless elegance.
+                    </p>
+
+                    <div class="purchase-actions">
+                        <div class="quantity-selector">
+                            <button class="qty-btn minus">-</button>
+                            <input type="number" value="1" min="1" class="qty-input">
+                            <button class="qty-btn plus">+</button>
+                        </div>
+                        <button class="add-to-cart-btn">ADD TO CART</button>
+                    </div>
+
+                    <div class="product-tabs">
+                        <div class="tab-item active">
+                            <h3>FRAGRANCE NOTES</h3>
+                            <div class="notes-grid-full">
+                                <div class="note-box-full">
+                                    <span class="note-label">🌟 Top Notes</span>
+                                    <p>Cinnamon<br>Bergamot<br>Nutmeg</p>
+                                    <p class="note-experience">The first impression — a warm yet refreshing spicy character.</p>
+                                </div>
+                                <div class="note-box-full">
+                                    <span class="note-label">🌸 Heart Notes</span>
+                                    <p>Dates<br>Vanilla Orchid<br>Heliotrope</p>
+                                    <p class="note-experience">The soul of the fragrance — smooth, sweet and inviting.</p>
+                                </div>
+                                <div class="note-box-full">
+                                    <span class="note-label">🌿 Base Notes</span>
+                                    <p>Amber<br>Tonka Bean<br>Musk<br>Sandalwood</p>
+                                    <p class="note-experience">The lasting impression — warm, creamy and sophisticated.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tab-item">
+                            <h3>FRAGRANCE PROFILE</h3>
+                            <ul class="profile-list">
+                                <li><strong>Fragrance Family:</strong> Oriental Gourmand · Amber · Spicy Woody</li>
+                                <li><strong>Scent Character:</strong> Warm · Sweet · Spicy · Creamy · Sophisticated</li>
+                                <li><strong>Concentration:</strong> Eau de Parfum (EDP)</li>
+                                <li><strong>Collection:</strong> Velirra Signature Collection</li>
+                                <li><strong>Gender:</strong> Unisex</li>
+                                <li><strong>Size:</strong> 50 ML</li>
+                            </ul>
+                        </div>
+
+                        <div class="tab-item">
+                            <h3>THE SCENT EXPERIENCE</h3>
+                            <div class="perf-grid">
+                                <div class="perf-item" style="grid-column:1/-1;"><strong>The Opening:</strong> A captivating
+                                    combination of cinnamon, bergamot and nutmeg introduces a warm yet refreshing spicy
+                                    character.</div>
+                                <div class="perf-item" style="grid-column:1/-1;"><strong>The Heart:</strong> Rich dates
+                                    blend beautifully with vanilla orchid and heliotrope, creating a smooth, sweet and
+                                    irresistibly inviting heart.</div>
+                                <div class="perf-item" style="grid-column:1/-1;"><strong>The Dry Down:</strong> Amber, tonka
+                                    bean, musk and sandalwood come together to create a warm, creamy and sophisticated
+                                    finish.</div>
+                            </div>
+                        </div>
+
+                        <div class="tab-item">
+                            <h3>WHEN TO WEAR</h3>
+                            <div class="perf-grid">
+                                <div class="perf-item"><strong>Evening occasions</strong></div>
+                                <div class="perf-item"><strong>Formal gatherings</strong></div>
+                                <div class="perf-item"><strong>Special celebrations</strong></div>
+                                <div class="perf-item"><strong>Romantic dinners</strong></div>
+                                <div class="perf-item"><strong>Autumn &amp; winter seasons</strong></div>
+                                <div class="perf-item"><strong>Everyday luxury</strong></div>
+                            </div>
+                        </div>
+
+                        <div class="tab-item">
+                            <h3>WHY CHOOSE VELIRRA SIGNATURE NOIR II?</h3>
+                            <div class="perf-grid">
+                                <div class="perf-item" style="grid-column:1/-1;">An elegant and distinctive fragrance profile</div>
+                                <div class="perf-item" style="grid-column:1/-1;">Beautifully balanced spicy and sweet accords</div>
+                                <div class="perf-item" style="grid-column:1/-1;">Rich oriental character</div>
+                                <div class="perf-item" style="grid-column:1/-1;">Sophisticated woody warmth</div>
+                                <div class="perf-item" style="grid-column:1/-1;">Premium Eau de Parfum concentration</div>
+                                <div class="perf-item" style="grid-column:1/-1;">Suitable for both men and women</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <div class="logo"><span class="logo-text">VELIRRA</span></div>
+                <p>Velirra has been crafting exceptional fragrances with a simple principle: excellence in every drop.
+                </p>
+            </div>
+            <div class="footer-column">
+                <h4>Collections</h4>
+                <ul>
+                    <li><a href="gents.html">Gents Line</a></li>
+                    <li><a href="ladies.html">Ladies Line</a></li>
+                    <li><a href="unisex.html">Unisex Line</a></li>
+                    <li><a href="premium.html">Premium Line</a></li>
+                    <li><a href="signature.html">Signature</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="mailto:velirrastore@gmail.com">velirrastore@gmail.com</a></li>
+                    <li><a href="https://wa.me/923710738971">WhatsApp: 03710738971</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Velirra. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
