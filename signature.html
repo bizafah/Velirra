@@ -215,6 +215,114 @@
             filter: brightness(0.88) contrast(1.08);
         }
 
+        /* ── SIGNATURE NOIR SERIES ── */
+        .sig-series-section {
+            background: #000;
+            padding: 20px 40px 100px;
+        }
+        .sig-series-card {
+            background: #000 !important;
+        }
+        .sig-series-head {
+            max-width: 1280px;
+            margin: 0 auto 48px;
+            text-align: center;
+        }
+        .sig-series-eyebrow {
+            font-size: 0.68rem;
+            letter-spacing: 0.35em;
+            color: #c5a059;
+            font-weight: 600;
+            text-transform: uppercase;
+            margin-bottom: 14px;
+        }
+        .sig-series-title {
+            font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+            font-weight: 800;
+            color: #fff;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }
+        .sig-series-grid {
+            max-width: 780px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 22px;
+        }
+        .sig-series-card .product-img-wrapper {
+            position: relative;
+            border: 1px solid rgba(197,160,89,0.3);
+            border-radius: 8px;
+            overflow: hidden;
+            background: #000;
+        }
+        .sig-series-card .product-img-wrapper img {
+            width: 100%;
+            aspect-ratio: 3 / 4;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+        .sig-series-card:hover .product-img-wrapper img {
+            transform: scale(1.05);
+        }
+        .sig-series-card .sale-badge {
+            position: absolute;
+            top: 14px; left: 14px;
+            background: linear-gradient(135deg,#b8860b,#ffd700);
+            color: #000;
+            font-size: 0.58rem;
+            font-weight: 800;
+            letter-spacing: 0.2em;
+            padding: 5px 14px;
+            border-radius: 2px;
+            text-transform: uppercase;
+            z-index: 2;
+        }
+        .sig-series-card .product-info {
+            padding-top: 18px;
+            text-align: center;
+        }
+        .sig-series-card .product-name {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #fff;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            margin-bottom: 6px;
+        }
+        .sig-series-card .product-inspiration {
+            font-size: 0.72rem;
+            color: #8a8070;
+            letter-spacing: 0.08em;
+            margin-bottom: 12px;
+        }
+        .sig-series-card .product-price .price-current {
+            font-size: 1.15rem;
+            font-weight: 800;
+            color: #c5a059;
+        }
+        .sig-series-card .add-to-cart {
+            margin-top: 16px;
+            width: 100%;
+            background: linear-gradient(135deg, #c5a059, #8a5e20);
+            color: #000;
+            border: none;
+            padding: 13px 24px;
+            font-size: 0.68rem;
+            letter-spacing: 0.2em;
+            font-weight: 800;
+            text-transform: uppercase;
+            cursor: pointer;
+            border-radius: 3px;
+            transition: all 0.3s ease;
+        }
+        .sig-series-card .add-to-cart:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(197,160,89,0.4);
+        }
+
         /* responsive */
         @media (max-width: 960px) {
             .sig-card { grid-template-columns: 1fr; }
@@ -449,6 +557,61 @@
 
                 </div><!-- /details -->
             </div><!-- /sig-card -->
+        </section>
+
+        <!-- SIGNATURE NOIR SERIES -->
+        <section class="sig-series-section">
+            <div class="sig-series-head">
+                <p class="sig-series-eyebrow">Velirra · The Signature Collection</p>
+                <h2 class="sig-series-title">Signature Noir Series</h2>
+            </div>
+            <div class="sig-series-grid">
+
+                <!-- Signature Noir II -->
+                <a href="product-signature-noir2.html" class="product-card sig-series-card">
+                    <div class="product-img-wrapper">
+                        <span class="sale-badge">✦ Signature</span>
+                        <img src="noir2.jpeg" alt="Velirra Signature Noir II">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Signature Noir II</h3>
+                        <p class="product-brand">VELIRRA</p>
+                        <p class="product-inspiration">Velirra Signature Collection · 50ML EDP</p>
+                        <p class="product-price">
+                            <span class="price-current">₨ 3,780</span>
+                        </p>
+                        <button class="add-to-cart"
+                                data-id="sig-noir2"
+                                data-name="Velirra Signature Noir II"
+                                data-price="3780">
+                            Add to Cart
+                        </button>
+                    </div>
+                </a>
+
+                <!-- Signature Noir III -->
+                <a href="product-signature-noir3.html" class="product-card sig-series-card">
+                    <div class="product-img-wrapper">
+                        <span class="sale-badge">✦ Signature</span>
+                        <img src="noir3.jpeg" alt="Velirra Signature Noir III">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Signature Noir III</h3>
+                        <p class="product-brand">VELIRRA</p>
+                        <p class="product-inspiration">Velirra Signature Collection · 50ML EDP</p>
+                        <p class="product-price">
+                            <span class="price-current">₨ 3,780</span>
+                        </p>
+                        <button class="add-to-cart"
+                                data-id="sig-noir3"
+                                data-name="Velirra Signature Noir III"
+                                data-price="3780">
+                            Add to Cart
+                        </button>
+                    </div>
+                </a>
+
+            </div>
         </section>
     </main>
 
