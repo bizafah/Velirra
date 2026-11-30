@@ -404,7 +404,7 @@ ul {
 }
 
 .product-card {
-    background: #0d0d0d;
+    background: #fff;
     transition: transform 0.4s ease, opacity 0.4s ease;
     text-align: center;
     text-decoration: none;
